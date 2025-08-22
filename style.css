@@ -1,0 +1,66 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #1c9edf;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        #noteInput {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-size: 16px;
+            resize: vertical;
+        }
+        #addBtn {
+            background: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-bottom: 18px;
+            transition: background 0.2s;
+        }
+        #addBtn:hover {
+            background: #0056b3;
+        }
+        .note {
+            background: #f9f9f9;
+            border-left: 4px solid #007bff;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            position: relative;
+        }
+        .deleteBtn {
+            position: absolute;
+            right: 12px;
+            top: 12px;
+            background: #dc3545;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            padding: 4px 8px;
+            cursor: pointer;
+            font-size: 13px;
+            transition: background 0.2s;
+        }
+        .deleteBtn:hover {
+            background: #a71d2a;
+        }
